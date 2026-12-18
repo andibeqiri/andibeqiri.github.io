@@ -16,18 +16,18 @@ pnpm-debug.log*
 # environment variables
 .env
 .env.production
-*.env
 
 # macOS-specific files
 .DS_Store
 
-# IDEs
+# jetbrains setting folder
 .idea/
-.vscode/
-*.code-workspace
 
 # pagefind
 public/pagefind
 
-# typescript build info
-*.tsbuildinfo
+# pnpm
+.pnpm-store
+
+# docker compose
+compose.override.yaml
